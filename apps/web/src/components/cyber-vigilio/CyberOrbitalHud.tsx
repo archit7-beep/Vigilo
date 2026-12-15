@@ -262,7 +262,7 @@ export function CyberOrbitalHud({
         <ellipse cx="280" cy="180" rx="260" ry="200" fill="url(#ambient-hud-glow)" />
 
         {/* -------------------------------------------------------------
-            2. Dense Outer Radial Tick Halo (Matches screenshot precision)
+            2. Dense Outer Radial Tick Halo
             ------------------------------------------------------------- */}
         <g className="outer-tick-halo">
           {outerTicks.map((t) => (

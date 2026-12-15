@@ -185,7 +185,7 @@ export function VigilioLandingPage({ onEnterDashboard, missionControlSlot }: Vig
         </section>
       )}
 
-      {/* 3. Deep Forest Teal Organic Wavy Section (Frame 00:02-00:03) */}
+      {/* 3. Deep Forest Teal Section */}
       <section className="landing-dark-forest-section" id="solutions">
         <div className="dark-forest-container">
           <div className="dark-forest-left">
@@ -228,7 +228,7 @@ export function VigilioLandingPage({ onEnterDashboard, missionControlSlot }: Vig
         </div>
       </section>
 
-      {/* 4. Horizontal Showcase Section: "Everything in one place" (Frame 00:04-00:06) */}
+      {/* 4. Horizontal Showcase Section */}
       <section className="landing-showcase-section" id="features">
         <div className="showcase-header">
           <span className="showcase-step-num">01 — 06</span>
@@ -350,7 +350,7 @@ export function VigilioLandingPage({ onEnterDashboard, missionControlSlot }: Vig
         </div>
       </section>
 
-      {/* 5. Bottom Call to Action Section (Frame 00:07-00:08) */}
+      {/* 5. Bottom Call to Action Section */}
       <section className="landing-bottom-cta-section">
         <div className="cta-content-box">
           <span className="cta-eyebrow">READY TO DEPLOY</span>

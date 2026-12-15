@@ -123,7 +123,7 @@ export function DarkHeroStage({
     <section className="cyber-dark-stage">
       {/* Left Column: Metrics & Ingestion */}
       <div className="stage-left-col">
-        {/* Header Breadcrumb with <- Dynamic View matching reference screenshot */}
+        {/* Header Breadcrumb */}
         <div className="dynamic-view-dropdown-wrap" style={{ position: 'relative' }}>
           <button
             className="stage-back-btn"
